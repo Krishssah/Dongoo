@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flipkart Style Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">Dongoo</div>
+
+    <input type="text" id="search" placeholder="Search for products">
+
+    <div class="cart">
+      🛒 Cart <span id="cartCount">0</span>
+    </div>
+  </header>
+
+  <!-- FILTERS -->
+  <div class="filters">
+    <select id="category">
+      <option value="all">All Categories</option>
+    </select>
+
+    <select id="sort">
+      <option value="">Sort By</option>
+      <option value="low">Price: Low → High</option>
+      <option value="high">Price: High → Low</option>
+    </select>
+  </div>
+
+  <!-- LOADER -->
+  <div id="loader" class="loader">
+    <div class="skeleton"></div>
+    <div class="skeleton"></div>
+    <div class="skeleton"></div>
+    <div class="skeleton"></div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <div class="products" id="products"></div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span id="close">&times;</span>
+      <img id="modalImg">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+      <p class="price" id="modalPrice"></p>
+      <button id="addCartBtn">Add to Cart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
